@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#f6b65a"/>
+      <stop offset="1" stop-color="#a6402b"/>
+    </radialGradient>
+    <linearGradient id="wood" x1="0" x2="1">
+      <stop offset="0" stop-color="#8a5428"/>
+      <stop offset=".35" stop-color="#cf9150"/>
+      <stop offset=".7" stop-color="#b87a3c"/>
+      <stop offset="1" stop-color="#744320"/>
+    </linearGradient>
+    <linearGradient id="bat" x1="0" x2="1">
+      <stop offset="0" stop-color="#e9bd80"/>
+      <stop offset="1" stop-color="#a96d35"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <ellipse cx="195" cy="377" rx="115" ry="13" fill="#000" opacity=".25"/>
+
+  <!-- legs and feet -->
+  <g stroke="#9a6231" stroke-width="17" stroke-linecap="round" fill="none">
+    <path d="M170 305 L166 362"/>
+    <path d="M222 305 L228 362"/>
+  </g>
+  <ellipse cx="156" cy="369" rx="25" ry="11" fill="#8a5428"/>
+  <ellipse cx="239" cy="369" rx="25" ry="11" fill="#8a5428"/>
+
+  <!-- left arm -->
+  <path d="M130 205 Q82 235 92 288" stroke="#9a6231" stroke-width="17" stroke-linecap="round" fill="none"/>
+  <circle cx="92" cy="291" r="14" fill="#b87a3c"/>
+
+  <!-- log body -->
+  <path d="M122 62 L122 300 Q122 326 196 326 Q270 326 270 300 L270 62 Z" fill="url(#wood)"/>
+  <g stroke="#744320" stroke-width="3" stroke-linecap="round" fill="none" opacity=".5">
+    <path d="M140 225 Q146 262 139 302"/>
+    <path d="M171 252 Q166 280 172 314"/>
+    <path d="M221 250 Q228 282 220 315"/>
+    <path d="M253 218 Q246 260 254 300"/>
+    <path d="M137 90 Q141 102 137 114"/>
+    <path d="M256 92 Q252 104 256 116"/>
+  </g>
+  <ellipse cx="196" cy="62" rx="74" ry="23" fill="#e8bd84"/>
+  <g fill="none" stroke="#b07a43" stroke-width="3">
+    <ellipse cx="196" cy="62" rx="54" ry="16"/>
+    <ellipse cx="196" cy="62" rx="33" ry="9"/>
+    <ellipse cx="196" cy="62" rx="13" ry="4"/>
+  </g>
+
+  <!-- face -->
+  <g stroke="#5a3216" stroke-width="8" stroke-linecap="round" fill="none">
+    <path d="M140 109 Q158 97 178 107"/>
+    <path d="M214 107 Q234 97 252 109"/>
+  </g>
+  <g stroke="#5a3216" stroke-width="3">
+    <circle cx="161" cy="141" r="25" fill="#fff"/>
+    <circle cx="231" cy="141" r="25" fill="#fff"/>
+  </g>
+  <circle cx="163" cy="143" r="13" fill="#2a150a"/>
+  <circle cx="229" cy="143" r="13" fill="#2a150a"/>
+  <circle cx="168" cy="138" r="4" fill="#fff"/>
+  <circle cx="234" cy="138" r="4" fill="#fff"/>
+  <path d="M190 148 Q181 180 196 182 Q211 180 202 148 Z" fill="#a66a33" stroke="#744320" stroke-width="3"/>
+  <path d="M158 203 Q196 227 234 203" stroke="#4a250f" stroke-width="7" stroke-linecap="round" fill="none"/>
+
+  <!-- bat and right arm -->
+  <g transform="rotate(20 315 235)">
+    <path d="M308 262 L300 112 Q300 88 317 88 Q334 88 334 112 L324 262 Z" fill="url(#bat)" stroke="#744320" stroke-width="3"/>
+    <rect x="304" y="258" width="24" height="10" rx="5" fill="#744320"/>
+  </g>
+  <path d="M264 212 Q292 262 311 244" stroke="#9a6231" stroke-width="17" stroke-linecap="round" fill="none"/>
+  <circle cx="312" cy="242" r="15" fill="#b87a3c"/>
+</svg>
